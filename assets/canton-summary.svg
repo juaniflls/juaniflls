@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="550" viewBox="0 0 1200 550" role="img" aria-labelledby="t d">
+<title id="t">Costa Rica 2026 — canton-level electoral analysis</title><desc id="d">Editorial summary card illustrating 84 cantons, with 63 won by PPSO and 21 won by PLN, as documented by the research repository. Not a screenshot or official electoral map.</desc>
+<rect width="1200" height="550" fill="#151a1d"/>
+<rect x="52" y="52" width="5" height="40" fill="#c87870"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="80" y="83" fill="#e9edee" font-size="24" letter-spacing="2.5">COSTA RICA / 2026</text>
+<text x="52" y="170" fill="#f0f2f2" font-size="48" font-weight="700">Canton-level electoral analysis</text>
+<text x="54" y="216" fill="#aeb9ba" font-size="24">An integrated election and socioeconomic research dataset</text>
+<text x="54" y="325" fill="#f0f2f2" font-size="86" font-weight="700">84</text>
+<text x="191" y="317" fill="#aeb9ba" font-size="22">CANTONS</text>
+<text x="54" y="405" fill="#aeb9ba" font-size="19">CANTONS WON BY PARTY</text>
+<rect x="54" y="433" width="813" height="21" rx="2" fill="#576d82"/>
+<rect x="867" y="433" width="271" height="21" rx="2" fill="#bf7770"/>
+<text x="54" y="491" fill="#e4e8e9" font-size="23" font-weight="600">PPSO  63</text>
+<text x="1138" y="491" fill="#e4e8e9" font-size="23" font-weight="600" text-anchor="end">PLN  21</text>
+<text x="54" y="526" fill="#8d999c" font-size="16">Research summary · counts from repository README · not an official map or application screenshot</text>
+</g>
+</svg>

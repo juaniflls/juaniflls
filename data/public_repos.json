@@ -1,0 +1,121 @@
+{
+  "owner": "juaniflls",
+  "public_project_count": 12,
+  "flagships": [
+    "atlas-electoral-costa-rica",
+    "midterms-2026-forecast",
+    "costa-rica-2026-canton-election-analysis",
+    "ruta-salud-migrante-cr",
+    "finova-van-financiamiento"
+  ],
+  "applied": [
+    "macro-studio",
+    "axiom-data-systems",
+    "eigenfaces-pca-recognition",
+    "bimbo-market-demand-analysis",
+    "walmart-m5-financial-expansion"
+  ],
+  "learning": [
+    "spacex-falcon9-landing-prediction",
+    "trump-approval-tracker"
+  ],
+  "new": [],
+  "repositories": [
+    {
+      "name": "atlas-electoral-costa-rica",
+      "url": "https://github.com/juaniflls/atlas-electoral-costa-rica",
+      "description": "Producto interactivo de consulta y análisis electoral de Costa Rica (1953–2026), desarrollado en Python y HTML como parte de la Práctica Profesional IFED–TSE.",
+      "language": "Python",
+      "stars": 1,
+      "last_push": "2026-12-01"
+    },
+    {
+      "name": "midterms-2026-forecast",
+      "url": "https://github.com/juaniflls/midterms-2026-forecast",
+      "description": "A reproducible electoral data science model for the 2026 U.S. midterms, combining temporal validation, House and Senate forecasts, Monte Carlo simulation, and an interactive dashboard.",
+      "language": "HTML",
+      "stars": 1,
+      "last_push": "2026-11-03"
+    },
+    {
+      "name": "costa-rica-2026-canton-election-analysis",
+      "url": "https://github.com/juaniflls/costa-rica-2026-canton-election-analysis",
+      "description": "Canton-level analysis of Costa Rica’s 2026 election using electoral, socioeconomic, crime, and geospatial data in Python.",
+      "language": "Jupyter Notebook",
+      "stars": 1,
+      "last_push": "2026-09-02"
+    },
+    {
+      "name": "ruta-salud-migrante-cr",
+      "url": "https://github.com/juaniflls/ruta-salud-migrante-cr",
+      "description": "Aplicación móvil de orientación para personas migrantes en Costa Rica, desarrollada con React Native y Expo. Integra rutas migratorias, sucursales CCSS, aseguramiento, apoyo y servicios financieros.",
+      "language": "TypeScript",
+      "stars": 1,
+      "last_push": "2026-08-25"
+    },
+    {
+      "name": "finova-van-financiamiento",
+      "url": "https://github.com/juaniflls/finova-van-financiamiento",
+      "description": "Aplicación web interactiva para evaluar proyectos de inversión con financiamiento bancario mediante VAN, TIR, amortización y análisis de sensibilidad.",
+      "language": "HTML",
+      "stars": 0,
+      "last_push": "2026-12-01"
+    },
+    {
+      "name": "macro-studio",
+      "url": "https://github.com/juaniflls/macro-studio",
+      "description": "Simulador interactivo de macroeconomíal: cuatro mercados, efectos de primer y segundo orden, diagramas causales y modelo IS–LM–BP.",
+      "language": "Jupyter Notebook",
+      "stars": 0,
+      "last_push": "2026-12-02"
+    },
+    {
+      "name": "axiom-data-systems",
+      "url": "https://github.com/juaniflls/axiom-data-systems",
+      "description": "Computational economics and data science: simulated Costa Rican cloud infrastructure firm",
+      "language": "Jupyter Notebook",
+      "stars": 0,
+      "last_push": "2026-12-02"
+    },
+    {
+      "name": "eigenfaces-pca-recognition",
+      "url": "https://github.com/juaniflls/eigenfaces-pca-recognition",
+      "description": "Reproducible Eigenfaces/PCA research: facial image matrices, SVM and KNN model selection, and audited results.",
+      "language": "Jupyter Notebook",
+      "stars": 0,
+      "last_push": "2026-12-02"
+    },
+    {
+      "name": "bimbo-market-demand-analysis",
+      "url": "https://github.com/juaniflls/bimbo-market-demand-analysis",
+      "description": "Reproducible microeconomic and retail analytics project using Grupo Bimbo Kaggle demand data, Costa Rican retail prices, and exploratory consumer survey evidence.",
+      "language": "Jupyter Notebook",
+      "stars": 1,
+      "last_push": "2026-08-16"
+    },
+    {
+      "name": "walmart-m5-financial-expansion",
+      "url": "https://github.com/juaniflls/walmart-m5-financial-expansion",
+      "description": "Financial evaluation of a simulated Walmart expansion in California, Texas, and Wisconsin using M5 data, forecasting, 5-year cash flows, NPV, IRR, MARR/TREMA, scenarios, and sensitivity analysis in Python.",
+      "language": "Jupyter Notebook",
+      "stars": 0,
+      "last_push": "2026-08-16"
+    },
+    {
+      "name": "spacex-falcon9-landing-prediction",
+      "url": "https://github.com/juaniflls/spacex-falcon9-landing-prediction",
+      "description": "End-to-end SpaceX Falcon 9 landing prediction project developed for the IBM Data Science Capstone. Includes API and web scraping, SQL, exploratory data analysis, Folium, Plotly Dash, and machine learning classification.",
+      "language": "Jupyter Notebook",
+      "stars": 0,
+      "last_push": "2026-11-16"
+    },
+    {
+      "name": "trump-approval-tracker",
+      "url": "https://github.com/juaniflls/trump-approval-tracker",
+      "description": "Automated scraper and historical tracker for U.S. presidential approval ratings across multiple poll aggregators.",
+      "language": "Jupyter Notebook",
+      "stars": 0,
+      "last_push": "2026-02-17"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="360" viewBox="0 0 1400 360" role="img" aria-labelledby="title desc">
+<title id="title">Juan Ignacio Garbanzo Fallas — data science and decision systems</title>
+<desc id="desc">Minimalist editorial profile banner, dark charcoal, clean typography, subtle vermilion accent and JG monogram.</desc>
+<rect width="1400" height="360" fill="#111416"/>
+<path d="M0 359.5H1400" stroke="#363c3f"/>
+<path d="M64 55H1336" stroke="#454b4e" stroke-opacity=".6"/>
+<rect x="65" y="55" width="51" height="3" fill="#c87870"/>
+<g font-family="Arial,Helvetica,sans-serif" fill="#e9eced">
+  <text x="66" y="101" font-size="16" font-weight="600" letter-spacing="4" fill="#b9c0c1">JI / PORTFOLIO</text>
+  <text x="64" y="176" font-size="52" font-weight="700" letter-spacing="-1.6">Juan Ignacio</text>
+  <text x="64" y="237" font-size="52" font-weight="700" letter-spacing="-1.6">Garbanzo Fallas</text>
+  <text x="67" y="292" font-size="18" font-weight="400" letter-spacing=".5" fill="#b5bec0">Data Science · Political Analytics · Computational Economics</text>
+  <text x="1335" y="308" font-size="14" text-anchor="end" letter-spacing="1.6" fill="#a3acad">COSTA RICA / 2026</text>
+</g>
+<path d="M1101 87V291" stroke="#373e40"/>
+<rect x="1151" y="117" width="162" height="162" rx="2" fill="none" stroke="#687174" stroke-width="1"/>
+<path d="M1152 117H1188" stroke="#c87870" stroke-width="3"/>
+<text x="1232" y="221" font-family="Arial,Helvetica,sans-serif" font-size="61" font-weight="700" text-anchor="middle" fill="#e9eced" letter-spacing="-5">JG</text>
+</svg>

@@ -1,0 +1,24 @@
+{
+  "owner": "juaniflls",
+  "featured": [
+    "atlas-electoral-costa-rica",
+    "midterms-2026-forecast",
+    "costa-rica-2026-canton-election-analysis",
+    "ruta-salud-migrante-cr",
+    "finova-van-financiamiento"
+  ],
+  "applied": [
+    "macro-studio",
+    "axiom-data-systems",
+    "eigenfaces-pca-recognition",
+    "bimbo-market-demand-analysis",
+    "walmart-m5-financial-expansion"
+  ],
+  "learning": [
+    "spacex-falcon9-landing-prediction",
+    "trump-approval-tracker"
+  ],
+  "excluded": ["juaniflls", "portfolio-manager-private"],
+  "include_forks": false,
+  "include_archived": false
+}
