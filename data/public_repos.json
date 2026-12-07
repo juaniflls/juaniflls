@@ -27,7 +27,7 @@
       "description": "Producto interactivo de consulta y análisis electoral de Costa Rica (1953–2026), desarrollado en Python y HTML como parte de la Práctica Profesional IFED–TSE.",
       "language": "Python",
       "stars": 1,
-      "last_push": "2026-12-01"
+      "last_push": "2026-12-07"
     },
     {
       "name": "midterms-2026-forecast",
@@ -59,7 +59,7 @@
       "description": "Aplicación web interactiva para evaluar proyectos de inversión con financiamiento bancario mediante VAN, TIR, amortización y análisis de sensibilidad.",
       "language": "HTML",
       "stars": 0,
-      "last_push": "2026-12-01"
+      "last_push": "2026-12-07"
     },
     {
       "name": "macro-studio",
